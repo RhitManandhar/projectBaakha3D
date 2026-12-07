@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.tsbuildinfo
+
+# Rhit's reference video for the opening (kept locally, not in the repo)
+book flip (online-video-cutter.com).mp4
